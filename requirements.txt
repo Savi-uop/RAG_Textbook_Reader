@@ -1,0 +1,13 @@
+streamlit
+langchain==0.2.16
+langchain-google-genai
+pypdf
+faiss-cpu
+python-dotenv
+langchain-community
+langchain-text-splitters
+langchain-classic
+bcrypt
+pinecone-client 
+langchain-pinecone
+langchain-core
