@@ -1,6 +1,3 @@
-For a Data Engineer and Associate Software Engineer, your README should look professional, modular, and easy to navigate. Since you are building this for your portfolio, it needs to highlight the RAG (Retrieval-Augmented Generation) architecture clearly.
-Copy and paste the content below into a file named README.md in your project root.
-
 📚 RAG Textbook AI Assistant
 An intelligent PDF-based Q&A system designed to help students query government textbooks. This project utilizes a Retrieval-Augmented Generation (RAG) architecture to provide accurate, context-aware answers directly from uploaded documents.
 🛠️ Tech Stack
